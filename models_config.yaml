@@ -1,0 +1,102 @@
+models:
+  # ── Logistic Regression variants ─────────────────────────────────────────
+  - name: "LogReg C=0.01 L2 lbfgs"
+    type: LogisticRegression
+    params:
+      C: 0.01
+      penalty: l2
+      solver: lbfgs
+      max_iter: 1000
+      class_weight: balanced
+      random_state: 42
+
+  - name: "LogReg C=0.1 L2 lbfgs"
+    type: LogisticRegression
+    params:
+      C: 0.1
+      penalty: l2
+      solver: lbfgs
+      max_iter: 1000
+      class_weight: balanced
+      random_state: 42
+
+  - name: "LogReg C=1.0 L2 lbfgs"
+    type: LogisticRegression
+    params:
+      C: 1.0
+      penalty: l2
+      solver: lbfgs
+      max_iter: 1000
+      class_weight: balanced
+      random_state: 42
+
+  - name: "LogReg C=10.0 L2 lbfgs"
+    type: LogisticRegression
+    params:
+      C: 10.0
+      penalty: l2
+      solver: lbfgs
+      max_iter: 1000
+      class_weight: balanced
+      random_state: 42
+
+  - name: "LogReg C=1.0 L1 liblinear"
+    type: LogisticRegression
+    params:
+      C: 1.0
+      penalty: l1
+      solver: liblinear
+      max_iter: 1000
+      class_weight: balanced
+      random_state: 42
+
+  - name: "LogReg C=0.1 L1 liblinear"
+    type: LogisticRegression
+    params:
+      C: 0.1
+      penalty: l1
+      solver: liblinear
+      max_iter: 1000
+      class_weight: balanced
+      random_state: 42
+
+  # ── Ridge Regression ─────────────────────────────────────────────────────
+  - name: "Ridge alpha=0.1"
+    type: Ridge
+    task: regression
+    params:
+      alpha: 0.1
+
+  - name: "Ridge alpha=1.0"
+    type: Ridge
+    task: regression
+    params:
+      alpha: 1.0
+
+  - name: "Ridge alpha=10.0"
+    type: Ridge
+    task: regression
+    params:
+      alpha: 10.0
+
+  # ── Lasso Regression ─────────────────────────────────────────────────────
+  - name: "Lasso alpha=0.01"
+    type: Lasso
+    task: regression
+    params:
+      alpha: 0.01
+      random_state: 42
+
+  - name: "Lasso alpha=0.1"
+    type: Lasso
+    task: regression
+    params:
+      alpha: 0.1
+      random_state: 42
+
+  - name: "Lasso alpha=1.0"
+    type: Lasso
+    task: regression
+    params:
+      alpha: 1.0
+      random_state: 42
